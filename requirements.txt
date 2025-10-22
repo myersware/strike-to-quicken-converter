@@ -1,0 +1,5 @@
+# Optional: pandas for advanced data processing
+# pandas>=1.3.0
+# python-dateutil>=2.8.0
+
+# Built-in modules only - no external dependencies required

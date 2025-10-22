@@ -1,0 +1,9 @@
+Date,Action,Security,Price,Quantity,Commission,Fees,Amount,Memo
+01/15/2024,Buy,AAPL,185.5,10,5.0,0,1855.0,Buy Apple shares
+01/20/2024,Sell,AAPL,190.25,5,2.5,0,951.25,Sell Apple shares
+02/01/2024,Buy,MSFT,380.0,8,7.5,0,3040.0,Buy Microsoft shares
+02/15/2024,Div,AAPL,0.96,,0,0,9.6,Apple dividend
+03/01/2024,Buy,TSLA,210.0,3,3.0,0,630.0,Buy Tesla shares
+03/15/2024,Sell,MSFT,395.5,4,4.0,0,1582.0,Sell Microsoft shares
+04/01/2024,Deposit,,1000.0,,,,Cash deposit
+04/15/2024,Withdrawal,,-500.0,,,,Cash withdrawal

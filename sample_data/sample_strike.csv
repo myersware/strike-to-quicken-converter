@@ -1,0 +1,10 @@
+Reference,Date & Time (UTC),Transaction Type,Amount USD,Fee USD,Amount BTC,Fee BTC,BTC Price,Cost Basis (USD),Destination,Description,Note
+5df0b325-2494-4fd1-81ba-d8972b51f95c,May 07 2025 04:34:25,Deposit,49.21,,,,,,,,
+ac183253-ff30-4899-8e16-8b68bb4ebfe5,May 07 2025 04:45:35,Purchase,-49.21,0.48,0.00050485,,96523.72,49.21,,,
+bd86227d-1303-4754-b2e4-25ac86a8fd0f,May 14 2025 04:03:48,Deposit,115.56,,,,,,,,
+9b6b12e7-357a-4362-a8bb-110b2062a991,May 14 2025 04:20:18,Purchase,-115.56,1.13,0.00110463,,103591.25,115.56,,,
+368ae812-e548-40d6-a1b7-e8876065aab3,May 21 2025 04:56:20,Deposit,100.04,,,,,,,,
+94175957-0c09-44c8-a365-37ccebf2d2cf,May 21 2025 05:10:20,Purchase,-100.04,0.94,0.00092203,,107480.23,100.04,,,
+c6051cb1-7a22-4f79-a3c4-df3579db3e58,May 28 2025 04:49:58,Deposit,83.48,,,,,,,,
+11f9c136-8b56-4c82-b413-a54441fd1f1a,May 28 2025 05:05:28,Purchase,-83.48,0.79,0.00075882,,108971.82,83.48,,,
+9b5f945d-9c58-4d8b-818b-2e39fd883922,May 31 2025 18:27:01,Send,,,-0.00329033,,,,bc1qcnpd79vjmnx7mjjft55rjhgvuup053rdug64zj,,
